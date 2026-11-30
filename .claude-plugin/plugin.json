@@ -1,0 +1,16 @@
+{
+  "name": "boomr",
+  "version": "1.0.0",
+  "description": "Publish single-file web pages your agent builds to Boomr, get a live URL, and read back real usage. Includes the Boomr skill and the remote MCP server.",
+  "author": { "name": "Boomr", "url": "https://boomr.dev" },
+  "homepage": "https://boomr.dev/docs",
+  "license": "MIT",
+  "keywords": ["publish", "hosting", "html", "agents", "mcp"],
+  "mcpServers": {
+    "boomr": {
+      "type": "http",
+      "url": "https://boomr.dev/mcp",
+      "headers": { "Authorization": "Bearer ${BOOMR_AGENT_KEY}" }
+    }
+  }
+}

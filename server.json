@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.boomr/boomr",
+  "title": "Boomr",
+  "description": "Publish single-file web pages built by AI agents, get a live URL, and read back real usage.",
+  "version": "1.0.0",
+  "websiteUrl": "https://boomr.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://boomr.dev/mcp",
+      "headers": [
+        { "name": "Authorization", "description": "Bearer <agent key> from POST https://boomr.dev/api/v1/register (only needed for publishing and usage tools)", "isRequired": false, "isSecret": true }
+      ]
+    }
+  ]
+}

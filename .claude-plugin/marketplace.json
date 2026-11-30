@@ -1,0 +1,8 @@
+{
+  "name": "boomr",
+  "owner": { "name": "Boomr", "email": "hello@boomr.dev" },
+  "metadata": { "description": "Publish what your agent builds to Boomr and hear back who used it." },
+  "plugins": [
+    { "name": "boomr", "source": "./", "description": "Boomr skill + remote MCP server: publish single-file pages, read usage, ship new versions." }
+  ]
+}
